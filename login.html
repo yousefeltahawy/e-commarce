@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign In | Scrubzz</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <a href="index.html" class="logo">
+          <img src="logo.png" alt="Scrubzz Logo" />
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Shop</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <a href="login.html" class="active">Sign In</a>
+          <a href="cart.html" class="cart-link">My Cart</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="auth-page">
+      <div class="auth-container">
+        <div class="auth-heading">
+          <img src="logo.png" alt="Scrubzz Logo" />
+          <h1>Welcome Back</h1>
+          <p>Sign in to your Scrubzz account.</p>
+        </div>
+
+        <form class="auth-form">
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input
+              type="password"
+              id="password"
+              name="password"
+              placeholder="Enter your password"
+              required
+            />
+          </div>
+
+          <div class="form-options">
+            <label>
+              <input type="checkbox" name="remember" />
+              Remember me
+            </label>
+            <a href="#">Forgot Password?</a>
+          </div>
+
+          <button type="submit" class="auth-button">SIGN IN</button>
+        </form>
+
+        <p class="auth-switch">
+          Don't have an account?
+          <a href="signup.html">Create Account</a>
+        </p>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <img src="logo.png" alt="Scrubzz Logo" />
+          <p>Professional Medical Wear</p>
+        </div>
+
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="products.html">Shop</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="footer-links">
+          <h3>My Account</h3>
+          <a href="login.html">Sign In</a>
+          <a href="signup.html">Create Account</a>
+          <a href="profile.html">My Profile</a>
+          <a href="cart.html">My Cart</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>Copyright &copy; 2026 Scrubzz. All Rights Reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
